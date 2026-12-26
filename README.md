@@ -6,7 +6,7 @@
 
 Marília, Brazil
 
-<a href="https://www.linkedin.com/in/edson-guillen-363320276"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+<a href="https://www.linkedin.com/in/edson-guillen"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
 
 </div>
 
