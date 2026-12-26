@@ -1,8 +1,15 @@
 <div align="center">
 
-# Hi, I'm Edson Guillen 👋
+<a href="https://github.com/Scriptum-Lang/Scriptum">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-dark-mobile.svg" />
+    <source media="(max-width: 600px)" srcset="assets/header-light-mobile.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
+    <img width="100%" alt="Full Stack Developer: C#/.NET, React, TypeScript, Ruby on Rails, Data Science and AI. Beside it, a factorial function written in Scriptum returns 120." src="assets/header-light.svg" />
+  </picture>
+</a>
 
-### Full Stack Developer · C#/.NET · React · TypeScript · Ruby on Rails
+# Hi, I'm Edson Guillen 👋
 
 Marília, Brazil
 

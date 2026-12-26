@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+<title id="t">Full Stack Developer</title>
+<desc id="d">C#/.NET, React, TypeScript, Ruby on Rails, Data Science and AI. A factorial function written in Scriptum returns 120.</desc>
+<style>
+.s{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+.m{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;white-space:pre}
+@media (prefers-reduced-motion:no-preference){.l{animation:a .35s ease-out both}}
+@keyframes a{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+</style>
+<rect width="1200" height="320" rx="16" fill="#0f3440"/>
+<path d="M628 0H1184a16 16 0 0 1 16 16V304a16 16 0 0 1-16 16H628Z" fill="#0b2a34"/><path d="M628 0V320" stroke="#1d4a58"/>
+<g class="s"><text x="56" y="142" font-size="54" font-weight="600" fill="#ffffff">Full Stack Developer</text>
+<text x="56" y="192" font-size="24" fill="#cfe3e6">C#/.NET · React · TypeScript · Ruby on Rails</text>
+<text x="56" y="228" font-size="24" font-weight="600" fill="#5fd0c0">Data Science &amp; AI</text></g>
+<g class="m" xml:space="preserve">
+<text class="l" style="animation-delay:0.42s" x="664" y="58" font-size="17"><tspan fill="#5fd0c0">functio</tspan><tspan fill="#d5e6e9"> </tspan><tspan fill="#a9d4ff">factorialis</tspan><tspan fill="#d5e6e9">(</tspan><tspan fill="#e8b56a">numerus</tspan><tspan fill="#d5e6e9"> </tspan><tspan fill="#d5e6e9">n</tspan><tspan fill="#d5e6e9">) -&gt; </tspan><tspan fill="#e8b56a">numerus</tspan><tspan fill="#d5e6e9"> {</tspan></text>
+<text class="l" style="animation-delay:0.64s" x="702.08" y="85" font-size="17"><tspan fill="#5fd0c0">si</tspan><tspan fill="#d5e6e9"> (</tspan><tspan fill="#d5e6e9">n</tspan><tspan fill="#d5e6e9"> &lt; </tspan><tspan fill="#f2a48c">2</tspan><tspan fill="#d5e6e9">) {</tspan></text>
+<text class="l" style="animation-delay:0.86s" x="740.16" y="112" font-size="17"><tspan fill="#5fd0c0">redde</tspan><tspan fill="#d5e6e9"> </tspan><tspan fill="#f2a48c">1</tspan><tspan fill="#d5e6e9">;</tspan></text>
+<text class="l" style="animation-delay:1.08s" x="702.08" y="139" font-size="17"><tspan fill="#d5e6e9">}</tspan></text>
+<text class="l" style="animation-delay:1.30s" x="702.08" y="166" font-size="17"><tspan fill="#5fd0c0">redde</tspan><tspan fill="#d5e6e9"> </tspan><tspan fill="#d5e6e9">n</tspan><tspan fill="#d5e6e9"> * </tspan><tspan fill="#a9d4ff">factorialis</tspan><tspan fill="#d5e6e9">(</tspan><tspan fill="#d5e6e9">n</tspan><tspan fill="#d5e6e9"> - </tspan><tspan fill="#f2a48c">1</tspan><tspan fill="#d5e6e9">);</tspan></text>
+<text class="l" style="animation-delay:1.52s" x="664" y="193" font-size="17"><tspan fill="#d5e6e9">}</tspan></text>
+
+<text class="l" style="animation-delay:1.74s" x="664" y="247" font-size="17"><tspan fill="#5fd0c0">functio</tspan><tspan fill="#d5e6e9"> </tspan><tspan fill="#a9d4ff">principalis</tspan><tspan fill="#d5e6e9">() { </tspan><tspan fill="#5fd0c0">redde</tspan><tspan fill="#d5e6e9"> </tspan><tspan fill="#a9d4ff">factorialis</tspan><tspan fill="#d5e6e9">(</tspan><tspan fill="#f2a48c">5</tspan><tspan fill="#d5e6e9">); }</tspan></text>
+<text class="l" style="animation-delay:2.24s" x="664" y="282" font-size="17" fill="#8fb0b8">$ scriptum run<tspan dx="16" fill="#f2a48c" font-weight="700">120</tspan></text>
+</g>
+</svg>
